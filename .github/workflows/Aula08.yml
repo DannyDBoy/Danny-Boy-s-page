@@ -1,4 +1,6 @@
- # Este é um fluxo de trabalho básico para ajudar você a começar com ações
+ Código de teste:
+
+# Este é um fluxo de trabalho básico para ajudar você a começar com ações
 
 
 
@@ -28,7 +30,6 @@ sobre :
 
 
 
-
 # Uma execução de fluxo de trabalho é composta de um ou mais trabalhos que podem ser executados sequencialmente ou em paralelo
 
 empregos :
@@ -54,7 +55,6 @@ empregos :
 
 
      # Executa um único comando usando o shell do runner
-
 
      - nome : Executa um script de uma linha
 
